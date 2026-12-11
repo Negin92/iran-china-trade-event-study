@@ -1,0 +1,4 @@
+outcome,coef_iran,permutation_p,rank_from_most_negative,n_units
+ln_imports,-1.5037810336503779,0.1,1,10
+ln_exports,-1.0452065281429361,0.1,1,10
+ln_total,-1.270620265573783,0.1,1,10

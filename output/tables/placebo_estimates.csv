@@ -1,0 +1,31 @@
+outcome,country,coef
+ln_imports,Egypt,-0.6608962421134544
+ln_imports,Iran,-1.5037810336503779
+ln_imports,Iraq,0.25180929032524124
+ln_imports,Kazakhstan,0.2722275301140473
+ln_imports,Kuwait,0.005778541245192722
+ln_imports,Oman,0.12478069097074573
+ln_imports,Pakistan,-0.17804008733082824
+ln_imports,Saudi Arabia,0.11971844149916261
+ln_imports,Turkey,-0.29426390043998296
+ln_imports,United Arab Emirates,0.35888573572987503
+ln_exports,Egypt,-0.03922461609932934
+ln_exports,Iran,-1.0452065281429361
+ln_exports,Iraq,0.019932391599489264
+ln_exports,Kazakhstan,0.07306431598991632
+ln_exports,Kuwait,-0.08956705012700476
+ln_exports,Oman,0.050902243794346484
+ln_exports,Pakistan,-0.36332733523849914
+ln_exports,Saudi Arabia,0.2481695999100437
+ln_exports,Turkey,0.060254191844007446
+ln_exports,United Arab Emirates,0.03979625832703021
+ln_total,Egypt,-0.16368987819698863
+ln_total,Iran,-1.270620265573783
+ln_total,Iraq,0.158095294226729
+ln_total,Kazakhstan,0.1256420377456719
+ln_total,Kuwait,-0.02459028514041296
+ln_total,Oman,0.12294465853028627
+ln_total,Pakistan,-0.4112395968603748
+ln_total,Saudi Arabia,0.14996009488745138
+ln_total,Turkey,-0.05837066728233833
+ln_total,United Arab Emirates,0.10124834208997642
