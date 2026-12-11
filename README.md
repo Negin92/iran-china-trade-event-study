@@ -83,7 +83,7 @@ N = 1,080 country-months. \*\*\* p < 0.01 (Driscoll–Kraay). The permutation p-
 | Exports to Iran | -0.16 (0.02) | -0.72 (0.02) [-51%] | -0.97 (0.02) [-62%] | 0.000 | 0.8 |
 | Total trade | -0.17 (0.02) | -0.60 (0.02) [-45%] | -1.26 (0.01) [-72%] | 0.000 | 0.1 |
 
-**How to read the pre-trend tests.** The Driscoll–Kraay Wald test rejects flat pre-trends for Iran, but it rejects equally strongly for every placebo country. With ten countries it over-rejects. The permutation test compares Iran's pre-trend statistic with those of the placebo countries, and it finds nothing unusual for imports or exports.
+**How to read the pre-trend tests.** The Driscoll–Kraay Wald test rejects flat pre-trends for Iran. With only ten countries, however, it over-rejects: for imports, 3 of the 9 placebo countries have a *larger* pre-trend statistic than Iran, and for exports 7 of 9 do. The permutation test ranks Iran's statistic among all ten, and it finds nothing unusual for imports or exports. For total trade, Iran's pre-period deviation is the largest of the ten (p = 0.1). This is one reason the analysis focuses on imports and exports separately.
 
 ![Placebo](output/figures/fig3_placebo_in_space.png)
 
